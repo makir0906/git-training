@@ -1,1 +1,2 @@
-Hello Git Training!A
+Hello Git Training!
+真木修正
